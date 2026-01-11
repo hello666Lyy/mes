@@ -1,0 +1,6 @@
+com\mes\quality\mapper\QualityRecordMapper.class
+com\mes\quality\service\QualityRecordService.class
+com\mes\quality\service\impl\QualityRecordServiceImpl.class
+com\mes\quality\mapper\QualityInspectionMapper.class
+com\mes\quality\service\impl\QualityInspectionServiceImpl.class
+com\mes\quality\service\QualityInspectionService.class

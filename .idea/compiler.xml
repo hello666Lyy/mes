@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="mes-quality" />
+        <module name="mes-controller" />
+        <module name="mes-equipment" />
+        <module name="mes-system" />
+        <module name="mes-production" />
+        <module name="mes-report" />
+        <module name="mes-common" />
+        <module name="mes-material" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="mes-common" options="-parameters" />
+      <module name="mes-controller" options="-parameters" />
+      <module name="mes-equipment" options="-parameters" />
+      <module name="mes-material" options="-parameters" />
+      <module name="mes-parent" options="-parameters" />
+      <module name="mes-production" options="-parameters" />
+      <module name="mes-quality" options="-parameters" />
+      <module name="mes-report" options="-parameters" />
+      <module name="mes-system" options="-parameters" />
+    </option>
+  </component>
+</project>

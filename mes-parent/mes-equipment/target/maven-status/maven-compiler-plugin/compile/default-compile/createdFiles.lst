@@ -1,0 +1,15 @@
+com\mes\equipment\service\EquipmentRunRecordService.class
+com\mes\equipment\mapper\EquipmentMapper.class
+com\mes\equipment\mapper\EquipmentInspectionMapper.class
+com\mes\equipment\service\impl\EquipmentRunRecordServiceImpl.class
+com\mes\equipment\service\impl\EquipmentMaintenanceServiceImpl.class
+com\mes\equipment\service\impl\EquipmentFaultServiceImpl.class
+com\mes\equipment\service\EquipmentFaultService.class
+com\mes\equipment\service\EquipmentService.class
+com\mes\equipment\service\impl\EquipmentInspectionServiceImpl.class
+com\mes\equipment\mapper\EquipmentRunRecordMapper.class
+com\mes\equipment\service\impl\EquipmentServiceImpl.class
+com\mes\equipment\mapper\EquipmentFaultMapper.class
+com\mes\equipment\mapper\EquipmentMaintenanceMapper.class
+com\mes\equipment\service\EquipmentInspectionService.class
+com\mes\equipment\service\EquipmentMaintenanceService.class

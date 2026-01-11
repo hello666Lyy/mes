@@ -1,0 +1,12 @@
+com\mes\material\service\impl\MaterialOutboundServiceImpl.class
+com\mes\material\mapper\MaterialInboundMapper.class
+com\mes\material\service\impl\MaterialStockServiceImpl.class
+com\mes\material\service\MaterialService.class
+com\mes\material\mapper\MaterialMapper.class
+com\mes\material\mapper\MaterialOutboundMapper.class
+com\mes\material\mapper\MaterialStockMapper.class
+com\mes\material\service\MaterialInboundService.class
+com\mes\material\service\MaterialOutboundService.class
+com\mes\material\service\impl\MaterialInboundServiceImpl.class
+com\mes\material\service\impl\MaterialServiceImpl.class
+com\mes\material\service\MaterialStockService.class

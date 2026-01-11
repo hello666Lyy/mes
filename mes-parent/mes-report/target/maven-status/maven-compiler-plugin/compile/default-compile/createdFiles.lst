@@ -1,0 +1,6 @@
+com\mes\report\mapper\ReportMapper.class
+com\mes\report\vo\EquipmentReportVO.class
+com\mes\report\vo\ProductionReportVO.class
+com\mes\report\vo\QualityReportVO.class
+com\mes\report\service\ReportService.class
+com\mes\report\service\impl\ReportServiceImpl.class

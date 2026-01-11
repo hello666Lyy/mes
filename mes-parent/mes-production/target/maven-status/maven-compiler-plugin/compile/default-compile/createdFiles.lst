@@ -1,0 +1,9 @@
+com\mes\production\service\ProductionOrderService.class
+com\mes\production\mapper\ProductionProcessMapper.class
+com\mes\production\mapper\ProductionRecordMapper.class
+com\mes\production\service\impl\ProductionProcessServiceImpl.class
+com\mes\production\mapper\ProductionOrderMapper.class
+com\mes\production\service\ProductionRecordService.class
+com\mes\production\service\impl\ProductionRecordServiceImpl.class
+com\mes\production\service\impl\ProductionOrderServiceImpl.class
+com\mes\production\service\ProductionProcessService.class
